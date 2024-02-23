@@ -1,4 +1,4 @@
-### Baruffolo Noemi, Dutto Patrick, Larovere Vanessa, Rinaldi Danilo 4^AROB
+### [Baruffolo Noemi](https://github.com/NoeBaru), [Dutto Patrick](https://github.com/PackixDutto), [Larovere Vanessa](https://github.com/VanexLarovere), [Rinaldi Danilo](https://github.com/Danilo-Rinaldi) 4^AROB
 
 ## PCTO 2024 - GAME ABILITY
 
