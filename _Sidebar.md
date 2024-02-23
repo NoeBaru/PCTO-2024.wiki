@@ -2,3 +2,4 @@
 ### [IDEA](https://github.com/NoeBaru/PCTO-2024/wiki/IDEA)
 ### [PEEKY EYES](https://github.com/NoeBaru/PCTO-2024/wiki/PEEKY-EYES)
 ### [TEAM](https://github.com/NoeBaru/PCTO-2024/wiki/TEAM)
+### [GALLERY](https://github.com/NoeBaru/PCTO-2024/wiki/GALLERY)
