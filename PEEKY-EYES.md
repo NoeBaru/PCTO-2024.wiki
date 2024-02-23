@@ -4,3 +4,5 @@ Our project is a game where you have to stop a monster in a hall with your eyes.
 
 the monster
 ![the monster](https://github.com/NoeBaru/PCTO-2024/blob/4132b6f6b9ba5d9f7b46eae8f05f9853950e8213/Project/Img/pixil-frame-0.png)
+
+(storia scary dietro)
