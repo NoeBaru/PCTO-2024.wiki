@@ -1,1 +1,1 @@
-(aggiungere foto e video mentre lavoriamo)
+![foto mentre lavoriamo](https://github.com/NoeBaru/PCTO-2024/blob/df8f18719c019d9c5d5eb64173d6ae8294950526/Project/Img/working.jpg)
