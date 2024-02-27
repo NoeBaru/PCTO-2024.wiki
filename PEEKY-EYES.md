@@ -9,4 +9,5 @@ our monster
 ![the monster](https://github.com/NoeBaru/PCTO-2024/blob/4132b6f6b9ba5d9f7b46eae8f05f9853950e8213/Project/Img/pixil-frame-0.png)
 
 (+ foto screen del gioco e qualcuno che lo prova)
-(link alla pagina della storia scary dietro)
+
+(+ link alla pagina della storia scary dietro)
