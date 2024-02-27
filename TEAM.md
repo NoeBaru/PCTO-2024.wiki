@@ -1,4 +1,4 @@
-# ByteStudio team
+# ByteStudio
 
 * Noemi Baruffolo: the project manager
 
