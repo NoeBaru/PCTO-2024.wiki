@@ -1,7 +1,7 @@
-# ByteStudio
+# ByteStudio team
 
-Noemi Baruffolo: the project manager
+* Noemi Baruffolo: the project manager
 
-Danilo Rinaldi and Vanessa Larovere: the programmers
+* Danilo Rinaldi and Vanessa Larovere: the programmers
 
-Patrick Dutto: the designer
+* Patrick Dutto: the designer
