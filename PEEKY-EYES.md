@@ -10,4 +10,4 @@ It advances slowly, and if found, points are earned, the winner is the one who c
 
 The name of the monster is SMILEY
 
-(+ add photo screen of the game)
+(+ add photo screen of the monster and of the game)
