@@ -4,30 +4,35 @@
 
 ### We are ByteStudio, a team that has developed video games for individuals with disabilities, who can still play through the use of eye tracker technology.
 
-***
-foto
-***
+# EYE TRACKER
+
+![Tobii eye tracker 4c black background](https://github.com/NoeBaru/PCTO-2024/blob/28721fa470e0b0279deaaeeaf3a2c62388332741/Project/Img/eyeTracker4c.jpg)
 
 ## For our projects, we employ eye tracking technology, which, through eye detection, enables a more accessible use of the device for individuals with disabilities or anyone seeking a more immersive experience.
-It generates benefits both in gaming and in daily life while using the device.
+## It generates benefits both in gaming and in daily life while using the device.
+## We have used TOBII EYE TRACKER 4C
 
-***
-foto
-***
+![Tobii eye tracker 4c PNG](https://github.com/NoeBaru/PCTO-2024/blob/28721fa470e0b0279deaaeeaf3a2c62388332741/Project/Img/TobiiEyeTracker4cPNG.png)
+
+![what is eyetracking](https://github.com/NoeBaru/PCTO-2024/blob/453cbf97b0d994f76a9138de44f0e63c802bd34d/Project/Img/what-is-eyetracking.png)
 
 In order to accelerate and improve the recovery process of the patient suffering from disabilities, games like ours focus on facilitating movement during the rehabilitation activity.
 
 ***
-foto
+[photo rehabilitation ](https://upload.wikimedia.org/wikipedia/commons/3/36/Using_a_head_mounted_laser_to_point_to_a_communication_board.jpg)
 ***
 
 This approach aims to make rehabilitation more accessible and pleasant, thus contributing to the overall well-being of the patient in difficult situations.
 
 ***
-foto
+photo "gameability2024cuneo.pptx"
 ***
 
 Our game is particularly beneficial for those who suffer from total paralysis.
 It allows them to maintain mental training and enjoy a moment of leisure through eye movement in order to accumulate the maximum possible number of points.
 
+![eye tracker on WIndows 10](https://github.com/NoeBaru/PCTO-2024/blob/bd91e506f544d671327f385535079e35deeae62a/Project/Img/eyeTracker.jpg)
 
+![Baruffolo testing eye tracker](https://github.com/NoeBaru/PCTO-2024/blob/bd91e506f544d671327f385535079e35deeae62a/Project/Img/noemi.jpg)
+
+(+ credits photo sites)
