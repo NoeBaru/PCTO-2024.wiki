@@ -10,4 +10,12 @@ It advances slowly, and if found, points are earned, the winner is the one who c
 
 The name of the monster is SMILEY
 
-(+ add photo screen of the monster and of the game)
+![mostro 2-pixilart](https://github.com/NoeBaru/PCTO-2024/assets/144808380/5954048d-1457-4d87-9ecb-7bf166d47486)
+
+menu start:
+
+![menuStartNew](https://github.com/NoeBaru/PCTO-2024/assets/144808380/f9ccc08e-4f40-4960-b87f-7f5d733505c0)
+
+instructions:
+
+![menuInstructions](https://github.com/NoeBaru/PCTO-2024/assets/144808380/a3e97bc3-b17b-4424-9ffc-644b2d63759d)
