@@ -19,13 +19,16 @@
 In order to accelerate and improve the recovery process of the patient suffering from disabilities, games like ours focus on facilitating movement during the rehabilitation activity.
 
 ***
-[photo rehabilitation ](https://upload.wikimedia.org/wikipedia/commons/3/36/Using_a_head_mounted_laser_to_point_to_a_communication_board.jpg)
+![Using_a_head_mounted_laser_to_point_to_a_communication_board](https://github.com/NoeBaru/PCTO-2024/assets/144808380/e3ad02b4-f66c-486a-8222-570f2a03dfc6)
+
 ***
 
 This approach aims to make rehabilitation more accessible and pleasant, thus contributing to the overall well-being of the patient in difficult situations.
 
 ***
-photo "gameability2024cuneo.pptx"
+![eyeTrackerUtility](https://github.com/NoeBaru/PCTO-2024/assets/144808380/d8966f16-f35f-4ea3-aac6-a839e7dd8b34)
+
+photo from "gameability2024cuneo.pptx"
 ***
 
 Our game is particularly beneficial for those who suffer from total paralysis.
@@ -34,5 +37,3 @@ It allows them to maintain mental training and enjoy a moment of leisure through
 ![eye tracker on WIndows 10](https://github.com/NoeBaru/PCTO-2024/blob/bd91e506f544d671327f385535079e35deeae62a/Project/Img/eyeTracker.jpg)
 
 ![Baruffolo testing eye tracker](https://github.com/NoeBaru/PCTO-2024/blob/bd91e506f544d671327f385535079e35deeae62a/Project/Img/noemi.jpg)
-
-(+ credits photo sites)
