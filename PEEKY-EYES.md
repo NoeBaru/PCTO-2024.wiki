@@ -18,4 +18,5 @@ menu start:
 
 instructions:
 
-![menuInstructions](https://github.com/NoeBaru/PCTO-2024/assets/144808380/a3e97bc3-b17b-4424-9ffc-644b2d63759d)
+![menuInstructions_PCTO](https://github.com/NoeBaru/PCTO-2024/assets/144808380/d076575d-66ce-4160-98f9-51f16f691a90)
+
