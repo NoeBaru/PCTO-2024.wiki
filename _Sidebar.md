@@ -1,6 +1,6 @@
 ### [HOME](https://github.com/NoeBaru/PCTO-2024/wiki#pcto-2024---game-ability)
 ### [TEAM](https://github.com/NoeBaru/PCTO-2024/wiki/TEAM)
-### [CONCEPT](https://github.com/NoeBaru/PCTO-2024/wiki/CONCEPT)
 ### [GUIDE](https://github.com/NoeBaru/PCTO-2024/wiki/GUIDE)
+### [CONCEPT](https://github.com/NoeBaru/PCTO-2024/wiki/CONCEPT)
 ### [PEEKY EYES](https://github.com/NoeBaru/PCTO-2024/wiki/PEEKY-EYES)
 ### [GALLERY](https://github.com/NoeBaru/PCTO-2024/wiki/GALLERY)
